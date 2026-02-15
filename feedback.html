@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B.Tech Feedback </title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+   <link rel="stylesheet" href="StyleFeedback.css">
+</head>
+<body>
+    <div>
+<nav class="nav3">
+        <ul>
+            <li><a href="College Website.html">Home</a></li>
+            <li><a href="About.html">About Us</a></li>
+            <li><a href="Admission.html">Admission</a></li>
+            <li><a href="Placement.html">Training & Placement</a></li>
+            <li><a href="Contact.html">Contact Us</a></li>
+            
+        </ul>
+       </nav>
+</div>
+
+    <div id="app-container">
+        
+        <div id="welcome-header">
+            <h3 id="h3">B.Tech Student Feedback Form</h3>
+            <div>
+                Logged in as: <strong id="display-username"></strong>
+                <button id="logout-btn" class="logout-btn">Logout</button>
+            </div>
+        </div>
+        
+        <div id="feedback-message"></div>
+
+        <form id="feedback-form">
+            <h4>Submit/Update Feedback</h4>
+            <input type="hidden" id="feedback-id" value=""> <div class="form-row">
+                <div>
+                    <label for="student-id">Student Roll No:</label>
+                    <input type="text" id="student-id" required placeholder="e.g., 2300900100...">
+                </div>
+                <div>
+                    <label for="student-id">Student Name:</label>
+                    <input type="text" id="student-name" required placeholder="e.g., Mr. Kumar">
+                </div>
+                
+            </div>
+
+           <label for="course">B.Tech Course:</label>
+    <select id="course" required>
+        <option value="">-- Select a Course --</option>
+        <option value="CSE">CSE</option>
+        <option value="AIML">AI/ML</option>
+        <option value="CyberSecurity">Cyber Security</option>
+    </select>
+
+    <label for="semester">Semester (1-8):</label>
+    <select id="semester" required disabled>
+        <option value="">-- Select a Course First --</option>
+    </select>
+
+    <label for="subject">Subject:</label>
+    <select id="subject" required disabled>
+        <option value="">-- Select a Semester First --</option>
+    </select>
+
+    
+    <script src="subjects.js"></script>
+
+     <div>
+                    <label for="teacher">Teacher Name:</label>
+                    <input type="text" id="teacher" required placeholder="e.g., Prof. Sharma">
+                </div>
+
+            <label>Subject Clarity Rating (1=Poor, 5=Excellent):</label>
+            <div class="rating-group">
+                <input type="radio" id="sub-r5" name="subject-rating" value="5" required><label for="sub-r5">5</label>
+                <input type="radio" id="sub-r4" name="subject-rating" value="4"><label for="sub-r4">4</label>
+                <input type="radio" id="sub-r3" name="subject-rating" value="3"><label for="sub-r3">3</label>
+                <input type="radio" id="sub-r2" name="subject-rating" value="2"><label for="sub-r2">2</label>
+                <input type="radio" id="sub-r1" name="subject-rating" value="1"><label for="sub-r1">1</label>
+            </div>
+
+            <label>Teacher Teaching Style Rating (1=Poor, 5=Excellent):</label>
+            <div class="rating-group">
+                <input type="radio" id="teach-r5" name="teacher-rating" value="5" required><label for="teach-r5">5</label>
+                <input type="radio" id="teach-r4" name="teacher-rating" value="4"><label for="teach-r4">4</label>
+                <input type="radio" id="teach-r3" name="teacher-rating" value="3"><label for="teach-r3">3</label>
+                <input type="radio" id="teach-r2" name="teacher-rating" value="2"><label for="teach-r2">2</label>
+                <input type="radio" id="teach-r1" name="teacher-rating" value="1"><label for="teach-r1">1</label>
+            </div>
+
+            <label for="comments">Suggestions/Comments:</label>
+            <textarea id="comments" rows="3" placeholder="Optional comments..."></textarea>
+
+            <button type="submit" id="submit-btn">Submit New Feedback</button>
+        </form>
+
+        <div id="feedback-data-section">
+            <h4>Feedback Records</h4>
+
+            <div style="margin-bottom: 15px;">
+                <input type="text" id="search-input" placeholder="Search by Student ID, Subject, or Teacher...">
+                <button id="search-btn">Search</button>
+            </div>
+
+            <table id="feedback-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Student RollNo.</th>
+                        <th>Student Name</th>
+                        <th>Course</th>
+                        <th>Semester</th>
+                        <th>Subject</th>
+                        <th>Teacher</th>
+                        <th>Sub Rating</th>
+                        <th>Comments</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="feedback-table-body">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+     <div class="copy">
+    <p > Copyright &copy IEC(Since 1999) <br>
+    Policy Privacy &nbsp;&nbsp;&nbsp;||&nbsp;&nbsp;&nbsp; Terms and Conditions</p>
+   
+  </div>
+   <script src="ScriptFeedback.js"></script>
+</body>
+</html>

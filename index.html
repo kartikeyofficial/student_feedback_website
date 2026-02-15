@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login & Registration</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="SignUp.css">
+</head>
+<body>
+
+    <div id="container">
+        <h2>Student Authentication</h2>
+        <div id="message"></div>
+        
+        <div id="registration-section">
+            <h3>Register</h3>
+            <form id="register-form">
+                <input type="text" id="reg-username" placeholder="Username" required><br>
+                <input type="password" id="reg-password" placeholder="Password" required><br>
+                <button type="submit">Register</button>
+            </form>
+            <p>Already have an account? <a href="#" id="show-login">Login here</a></p>
+        </div>
+
+        <div id="login-section" style="display: none;">
+            <h3>Login</h3>
+            <form id="login-form">
+                <input type="text" id="log-username" placeholder="Username" required><br>
+                <input type="password" id="log-password" placeholder="Password" required><br>
+                <button type="submit">Login</button>
+            </form>
+            <p>Don't have an account? <a href="#" id="show-register">Register here</a></p>
+        </div>
+    </div>
+
+    <script src="SignUp.js"></script>
+</body>
+</html>
